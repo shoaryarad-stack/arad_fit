@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1120">
+<meta name="description" content="آراد فیت — راهنمای هوشمند سایز لباس و برگهٔ خیاطی حرفه‌ای | arad_developer_company">
+<meta name="application-name" content="آراد فیت | arad_developer_company">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="آراد فیت">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<title>آراد فیت | arad_developer_company</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3eb;color:#282d28;font:16px/1.8 Tahoma,Arial,sans-serif}header,main,footer{max-width:760px;margin:auto;padding:16px 24px}header,.line,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{border-bottom:1px solid #d6d5c9}.brand{display:flex;gap:10px;align-items:center;font-size:23px}.mark{width:37px;height:37px;background:#1f493c;border-radius:12px;display:grid;place-items:center;color:#fff4d5}.mark svg{width:29px;height:29px}button,input,select{font:inherit;color:inherit}button,select,input{border-radius:11px;border:1px solid #cccdbf;background:#fffef9;padding:9px 13px}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b3793a;outline-offset:2px}.link{background:none;border:none;text-decoration:underline;text-underline-offset:4px;padding:7px}.hero{background:#e2e8d8;border:1px solid #ced8c3;border-radius:21px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:8px}.hero svg{width:100px;flex-shrink:0;height:85px}.hero h1,h1,h2,h3{line-height:1.55}.hero h1{font-size:clamp(23px,5vw,36px);margin:3px 0}.muted,small{color:#596558}.steps{font-size:14px;color:#516553;margin:8px 0 16px}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:15px 0 22px}.tile{display:grid;justify-items:center;gap:4px;background:#fffdf6;padding:12px 4px}.tile svg{width:44px;height:43px}.active{border-color:#24533f!important;background:#e4eedf!important;box-shadow:inset 0 0 0 1px #24533f}.options{display:flex;gap:6px;flex-wrap:wrap}.options button{flex:1}.panel,details{background:#fffdf7;border:1px solid #d5d4c8;padding:16px;border-radius:15px;margin:14px 0}.primary{background:#204c3b;color:white;border:0;width:100%;margin-top:12px;padding:13px;font-weight:bold}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}label{display:grid;gap:4px;margin:9px 0;font-size:15px}select,input{width:100%;min-width:0}summary{cursor:pointer;font-weight:bold}.field{display:grid;grid-template-columns:80px minmax(0,1fr);gap:14px;align-items:center}.field svg{width:80px;height:95px;background:#e9ecdf;border-radius:10px}.field p{font-size:14px;margin:0}.field label{font-weight:bold}.tag{display:inline-block;background:#ebe5d4;padding:1px 9px;border-radius:6px;font-size:13px}.result{color:#214e3c;font-size:clamp(30px,7vw,54px);margin:5px 0}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}td,th{padding:7px;border-bottom:1px solid #ddd}.editrow{border:1px solid #d4d7c8;border-radius:10px;margin:10px 0;padding:10px}.editrow label{margin:4px 0}.row input{flex:1}.unit{font-size:14px;color:#627060}footer{border-top:1px solid #d4d6c9;text-align:center;font:13px monospace;color:#596558;margin-top:24px}.error{color:#933d23}h2{font-size:20px;margin:10px 0}main{min-height:70vh}.stage{color:#406149;font-size:14px} @media(max-width:500px){header,main,footer{padding:13px 15px}.hero{padding:15px}.hero svg{width:65px}.tiles{gap:6px}.tile{font-size:14px}.pair{grid-template-columns:1fr}.brand{font-size:21px}}
+.hero{background-color:#e4e9dc;background-image:repeating-linear-gradient(90deg,transparent 0 15px,#29453018 15px 16px);background-size:100% 8px;background-repeat:no-repeat;background-position:bottom}.hero svg{color:#31543d}.outcome{padding:22px;border-radius:20px;background:#1f4637;color:#faf8eb}.outcome .result{color:#e2ecbb}.outcome .tag{color:#314631}.outcome small{color:#d9e3ce}.measure h2{margin:0}.measure .field svg{height:80px}.readings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.readings input{font-size:19px}.compare{border-top:1px solid #d5dacd;margin-top:12px;padding-top:12px}.compare span,.compare small{display:block}.compare span{font-size:14px}.rail{height:6px;border-radius:5px;background:#cbd9bd;position:relative;margin:14px 6px}.dot{position:absolute;top:-3px;background:#2c543c;border-radius:50%;width:12px;height:12px;transform:translateX(-50%)}.d1{top:-1px;width:8px;height:8px;background:#bf733f}.tile:hover,.options button:hover{border-color:#5a795e} :root{color-scheme:dark;--bg:#0b1120;--card:#162033;--soft:#101a2b;--text:#f1f5f9;--muted:#a9b9ce;--line:#35425a;--blue:#6bd3ff;--action:#075a79}
+html.light{color-scheme:light;--bg:#f4f3ec;--card:#fffef9;--soft:#eeeee4;--text:#203329;--muted:#54675c;--line:#c5cec2;--blue:#145f57;--action:#225341}
+body{background:radial-gradient(ellipse at 85% 0%,#5495cb18,transparent 52%),var(--bg);color:var(--text);min-height:100vh}header,main,footer{max-width:820px}header,.editrow,footer,td,th,.compare{border-color:var(--line)}button,input,select,.tile,.panel,details,.measure{background:var(--card);border-color:var(--line);color:var(--text)}.primary{background:var(--action);color:white}.muted,small,.steps,footer,.stage,.unit{color:var(--muted)}.hero,.outcome{background:linear-gradient(125deg,#193a56,#173449 55%,#16404a);color:#f5fbfb;border:1px solid #467186}.hero svg,.hero small,.outcome .result{color:#8cdfff}.hero small{font:600 12px monospace;letter-spacing:2px}.mark{background:#145a70;color:#c8f2ff}.field svg{color:#15425a;background:#cbe4e8}.active{background:var(--soft)!important;border-color:var(--blue)!important;box-shadow:inset 0 0 0 1px var(--blue);color:var(--blue)}.tag{color:#213228;background:#d9e7bc}a,.link{color:var(--blue)}.tiles{margin-bottom:4px}.tile svg{color:var(--blue)}.wide{display:block;width:100%;margin-top:9px}.find{margin-top:16px}.tablejump{font-size:14px;margin:2px}.error{color:#fb987d}.light .error{color:#952e1e}.tools{display:flex;align-items:center;gap:4px}.tools button{font-size:14px}.rail{background:#758995}.dot{background:#15b9f4}.d1{background:#ffad53}#brandCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}#brandCards article{margin:0}#brandCards p{font-size:14px}.tablejump{border-color:var(--blue)}.light .hero,.light .outcome{background:linear-gradient(130deg,#204c40,#2d5048)}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.shead{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:2px solid var(--blue);padding-bottom:8px}.flags{background:var(--soft);border-radius:10px;padding:10px 28px;font-size:14px}.sheet h2{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:20px}textarea{width:100%;font:13px/1.9 Tahoma,Arial;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px}.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:14px 0}.bar{position:sticky;bottom:0;display:flex;align-items:center;gap:12px;background:var(--bg);padding:10px 0;border-top:1px solid var(--line)}.bar button{margin:0;width:auto;padding:11px 20px}.meter{flex:1;height:8px;border-radius:5px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%;background:var(--blue);width:0;transition:width .2s}input[aria-invalid=true]{border-color:#e0674a}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:8px;margin:12px 0}.cards div{background:var(--soft);border-radius:12px;padding:10px;text-align:center;font-size:13px}.cards b{display:block;font-size:22px;color:var(--blue)}details summary b{float:left;font-weight:normal;color:var(--muted)}@page{margin:12mm}
+button{position:relative;overflow:hidden;transition:transform .15s cubic-bezier(.3,1.6,.5,1),box-shadow .2s,background .2s,border-color .2s}button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 6px 16px #0003}button:active:not(:disabled){transform:scale(.94);box-shadow:none}.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.28;transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}@keyframes rip{to{transform:scale(1);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}@keyframes float{50%{transform:translateY(-7px) rotate(-4deg)}}@keyframes wob{30%{transform:rotate(-9deg) scale(1.18)}60%{transform:rotate(6deg) scale(1.05)}}@keyframes glow{50%{box-shadow:0 0 0 7px #15b9f425}}@keyframes drape{from{opacity:0;transform:scaleY(.55) translateY(-14px)}}@keyframes pop{from{opacity:0;transform:scale(.6)}}
+main>*{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}main>*:nth-child(2){animation-delay:.05s}main>*:nth-child(3){animation-delay:.1s}main>*:nth-child(4){animation-delay:.15s}main>*:nth-child(n+5){animation-delay:.2s}
+.hero svg{animation:float 3.4s ease-in-out infinite}.primary{animation:glow 2.8s ease-in-out infinite}.tile.active svg{animation:wob .6s}.tile:hover svg{transform:scale(1.12);transition:transform .2s}.cards div{animation:pop .5s cubic-bezier(.3,1.5,.5,1) both}.cards div:nth-child(2){animation-delay:.07s}.cards div:nth-child(3){animation-delay:.14s}.cards div:nth-child(4){animation-delay:.21s}.cards div:nth-child(5){animation-delay:.28s}
+svg polygon{transform-box:fill-box;transform-origin:center top;animation:drape .8s cubic-bezier(.2,.8,.2,1) both}svg polygon:nth-of-type(n+6){animation-delay:.2s}svg polygon:nth-of-type(n+10){animation-delay:.4s}svg polygon:nth-of-type(n+13){animation-delay:.6s}
+.mark{background:none;border-radius:11px;overflow:hidden}.mark svg{width:37px;height:37px;transition:transform .4s}.mark:hover svg{transform:rotate(360deg)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{flex-wrap:wrap}.tools{gap:8px;flex-shrink:0}.row{flex-wrap:wrap}
+.tbtn{display:inline-flex;align-items:center;gap:7px;padding:9px 11px;border-radius:14px;white-space:nowrap;font-size:14px;line-height:1;background:var(--soft);border:1px solid var(--line)}.tbtn svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;transition:transform .25s}.tbtn:hover svg{transform:scale(1.15) rotate(-6deg)}.tbtn .lb{display:none}.tbtn .w1,.tbtn .w2{animation:wave 1.4s ease-in-out infinite}.tbtn .w2{animation-delay:.25s}@keyframes wave{50%{opacity:.2}}@media(min-width:560px){.tbtn .lb{display:inline}}
+.link{background:var(--soft);border:1px solid var(--line);text-decoration:none;border-radius:999px;padding:7px 15px;white-space:nowrap;font-size:14px;color:var(--blue)}.link:hover{border-color:var(--blue)}
+.figbox{position:sticky;top:0;z-index:6;display:flex;gap:12px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 14px;margin:10px 0;box-shadow:0 8px 18px #0004}.figbox svg{height:128px;width:60px;flex-shrink:0}.figbox p{margin:2px 0 0;font-size:13px;line-height:1.6}#figsvg polygon{animation:none}.hl{stroke:#ffad53;stroke-width:4;stroke-linecap:round;fill:none;animation:hlp 1s ease-in-out infinite}@keyframes hlp{50%{opacity:.3}}
+@media print{.noprint,header,footer{display:none!important}body{background:#fff!important}.sheet,.sheet *{color:#000!important;background:transparent!important;border-color:#888!important}.sheet{border:0;padding:0}table{font-size:12px}}
+
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-sub{font:600 10px/1.2 monospace;letter-spacing:.4px;color:var(--muted);opacity:.9}
+#installBtn[hidden]{display:none!important}
+body{padding-bottom:env(safe-area-inset-bottom,0)}
+</style>
+</head>
+<body>
+<header>
+ <strong class="brand">
+  <span class="mark" id="logo"></span>
+  <span class="brand-text">
+   <span>آراد فیت</span>
+   <small class="brand-sub" dir="ltr">arad_developer_company</small>
+  </span>
+ </strong>
+ <div class="tools">
+  <button class="tbtn" id="installBtn" hidden></button>
+  <button class="tbtn" id="theme"></button>
+  <button class="tbtn" id="snd"></button>
+  <button class="tbtn" id="manage"></button>
+ </div>
+</header>
+<main id="app"></main>
+<footer dir="ltr">Arad Fit PWA · arad_developer_company</footer>
+<script>
+const $=s=>document.querySelector(s), app=$('#app');
+const esc=x=>String(x??'').replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
+const cats=['پیراهن','شلوار','تی‌شرت','مانتو','کت','دامن','لباس مجلسی'], genders=['زنانه','مردانه','یونیسکس'];
+const shapes=['M17 10l9-5 6 6 6-6 9 5 9 17-9 5-4-7v30H21V25l-4 7-9-5z M26 5l1 10 5-4 5 4 1-10 M32 12v41','M17 7h30l3 49H36l-4-31-5 31H13z M17 14h30 M32 14v10','M20 9l7-3q5 7 11 0l7 3 12 13-9 9-5-5v26H21V26l-5 5-9-9z','M23 7l9 5 8-5 7 5 7 30-7 2-4-15 3 28H18l3-28-4 15-7-2 7-30z M32 13v43','M23 7l9 4 9-4 7 8 6 32-8 1-4-20 1 24-11-3-12 3 1-24-4 20-8-1 6-32z M24 8l8 24 9-24','M22 10h20l12 40q-22 8-44 0z M22 16h20 M26 20l-5 25 M38 20l5 25','M25 5h4q3 8 6 0h4l4 15-7 9 16 24q-20 8-40 0l16-24-7-9z'];
+function svg(path,extra=''){return '<svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+path+'"/>'+extra+'</svg>'}
+const tape=svg('M10 26c0-15 44-15 44 0s-44 15-44 0z M10 26v14c0 12 25 14 44 6v-8l7-4V23l-7 3 M18 36v5 M25 37v8 M34 37v5 M43 35v7','<ellipse cx="32" cy="26" rx="8" ry="3" />');$('#logo').innerHTML=tape;
+const defs={chest:['دور سینه','متر را افقی دور برجسته‌ترین قسمت سینه بگیر.'],neck:['دور گردن','متر را دور پایهٔ گردن، در محل قرارگیری یقه بگیر.'],waist:['دور کمر','متر را افقی دور کمر طبیعی، بین دنده و لگن بگیر.'],hip:['دور باسن','متر را افقی دور پهن‌ترین قسمت باسن بگیر.'],inseam:['قد داخل پا','از محل اتصال پاها تا پایین پا، در امتداد داخل پا اندازه بگیر.'],cw:['عرض سینه','از زیر یک حلقه‌آستین تا زیر حلقه‌آستین دیگر مستقیم اندازه بگیر.'],ww:['عرض کمر','فاصلهٔ مستقیم دو لبهٔ کمر لباس را بگیر.'],hw:['عرض باسن','فاصلهٔ دو لبه در پهن‌ترین قسمت باسن لباس را بگیر.'],seam:['طول درز داخلی','از اتصال فاق تا لبهٔ پایین شلوار روی درز داخلی اندازه بگیر.']};
+Object.assign(defs,{arm:['قد آستین','با دست کمی خم از سر شانه تا مچ اندازه بگیر.'],shoulder:['عرض شانه','فاصلهٔ دو سر شانه را از پشت بگیر.'],height:['قد بدن','بدون کفش صاف بایست و فاصلهٔ کف پا تا بالای سر را بگیر.'],topLength:['قد تی‌شرت','روی لباس صاف از بالای سرشانه کنار یقه تا لبهٔ پایین بگیر.']});
+function guide(k){if(k==='height')return svg('M26 14a6 6 0 1 1 12 0a6 6 0 1 1-12 0 M26 23h12l6 17-5 2-4-10 2 24h-4l-1-14-2 14h-5l2-24-4 10-5-2z','<path stroke="#b25631" stroke-dasharray="3 2" d="M50 8v48 M46 8h8 M46 56h8"/>');const flat=['cw','ww','hw','seam','topLength'].includes(k),leg=['waist','hip','inseam','ww','hw','seam'].includes(k);
+const path=flat?shapes[leg?1:0]:leg?'M20 5q0 7-4 15l2 36h10l4-29 4 29h10l2-36q-4-8-4-15':'M27 5v7l-12 5-7 21 7 2 6-15 1 30h20l1-30 6 15 7-2-7-21-12-5V5';
+const range={height:[32,3,32,58],shoulder:[16,17,47,17],arm:[47,18,55,39],topLength:[26,8,26,54],chest:[20,24,44,24],neck:[26,12,38,12],cw:[20,25,44,25],waist:[19,11,45,11],ww:[17,9,47,9],hip:[16,21,48,21],hw:[16,19,48,19],inseam:[32,27,36,55],seam:[32,25,36,55]}[k];
+return svg(path,'<path stroke="#b25631" stroke-width="3" stroke-dasharray="3 2" d="M'+range.slice(0,2).join(' ')+'L'+range.slice(2).join(' ')+'"/>')}
+const family=c=>families[c];
+const families=[0,1,2,3,4,5,6];
+const additions=[
+ [2,'هودی','دورس','سویشرت','پولوشرت','تی‌شرت اورسایز','تاپ','پلیور','یقه‌اسکی','کراپ‌تاپ','ژاکت بافت'],
+ [0,'شومیز','اورشرت'],[1,'شلوار جین','شلوار کارگو','شلوار بگ','شلوار وایدلگ','جاگر','لگ','شلوارک','شلوار چینو'],
+ [4,'بلیزر','بامبر','کت جین','وست','کاپشن پافر'],[3,'ترنچ‌کت','بارانی','پالتو','کیمونو'],[5,'دامن پلیسه','دامن میدی'],[6,'پیراهن ماکسی','سرهمی']
+];
+const silhouettes={'هودی':'M23 15q0-12 9-12t9 12l8 3 8 26-8 3-6-16v24H21V31l-6 16-8-3 8-26z M23 15l9 8 9-8 M24 45l3-6h10l3 6 M29 24v8m6-8v8','وست':'M22 8l7-3 3 9 4-9 7 3q-3 12 4 17v25l-11 5-4-4-4 4-11-5V25q8-5 5-17z M32 14v36','شلوارک':'M16 12h32l4 34-16 2-4-15-4 15-16-2z M16 19h32 M32 19v12','شلوار کارگو':'M19 6h26l5 50H35l-3-31-3 31H14z M18 14h28 M16 29h10v9H16 M38 29h10v9H38','دامن پلیسه':'M22 8h20l12 43q-22 8-44 0z M21 15h22 M25 16l-7 34 M30 16l-2 36 M35 16l2 36 M39 16l7 34'};
+function addCategory(name,f){cats.push(name);families.push(f);shapes.push(silhouettes[name]||shapes[f])}
+for(const [f,...names] of additions)for(const name of names)addCategory(name,f);
+let customCats=[];try{customCats=JSON.parse(localStorage.getItem('arad.custom.categories'))||[]}catch{}
+const validName=name=>typeof name==='string'&&/^[\p{L}\p{M}\p{N}\s‌-]{1,48}$/u.test(name)&&!!name.trim();
+for(const c of customCats)if(validName(c.name)&&Number.isInteger(c.f)&&c.f>=0&&c.f<=6&&!cats.includes(c.name))addCategory(c.name,c.f);
+const directory=[];
+function register(region,url,entries){for(const [name,about] of entries)directory.push({name,region,url,about})}
+register('ایران','https://najvafact.com/22690/iranian-clothing-brands/',[
+ ['هاکوپیان','لباس رسمی مردانه'],['پاتن جامه','پوشاک خانوادگی'],['تن درست','پوشاک با الیاف طبیعی'],['سله‌بن','پوشاک خانواده'],['بادی اسپینر','روزمره و کژوال'],['سارک','پوشاک زنانه'],['تولیکا','پوشاک زنانه'],['ایران برک','پوشاک رسمی مردانه'],['سالیان','پوشاک خانواده'],['وینزو','پوشاک زنانه و مردانه'],['ناریان','پوشاک ایرانی'],['آرین اسپرت','پوشاک ورزشی']]);
+register('ایران','https://setare.com/fa/news/247701/برندهای-پوشاک-ایرانی/',[
+ ['گراد','پوشاک مردانه'],['ال سی من','پوشاک مردانه'],['ایکات','پوشاک مردانه'],['انارگل','پوشاک زنانه'],['بته جقه','پوشاک زنانه'],['جامه پوش آرا','پوشاک ایرانی'],['جامعه','پوشاک مردانه'],['زیبو','پوشاک زنانه'],['سرژه','پوشاک زنانه'],['کانی راش','پوشاک مردانه'],['رامکات','پوشاک زنانه']]);
+const hee='https://heevanco.com/product/',con='https://conureco.ir/size-guide',pc='https://pierrecardin.ir/size-guide',adi='https://support.dtb.adidas.com/static-content/size-charts/en_GB/apparel/',nike='https://www.nike.com/size-fit/mens_tops_alpha';
+register('ایران',hee+'hida-women-pants/',[['هیوان','پوشاک روزمره؛ جدول در صفحهٔ محصول']]);
+register('ایران',con,[['کانور','راهنمای مانتو، شومیز و کت']]);
+register('جهان',pc,[['پیر کاردین','راهنمای بازار ایران']]);
+register('جهان',adi+'size-m_tops.html',[['آدیداس','پوشاک ورزشی · راهنمای بریتانیا']]);
+register('جهان',nike,[['نایکی','پوشاک ورزشی · راهنمای آمریکا']]);
+register('جهان','https://hmgroup.com/brands/',[['اچ اند ام','H&M'],['کاس','COS'],['ویک‌دی','Weekday'],['آرکت','ARKET'],['اند آدر استوریز','& Other Stories'],['چیپ ماندی','Cheap Monday']]);
+register('جهان','https://www.fastretailing.com/eng/group/',[['یونیکلو','UNIQLO'],['جی‌یو','GU'],['تئوری','Theory'],['پی‌ال‌اس‌تی','PLST'],['کنتوار د کوتونیِه','Comptoir des Cotonniers'],['پرنسس تم‌تم','Princesse tam.tam']]);
+const verified=[];
+function published(brand,model,category,gender,type,fs,labels,data,url,note){
+ const rows=labels.map((label,i)=>({label,r:Object.fromEntries(fs.map((k,j)=>[k,Array.isArray(data[i][j])?data[i][j]:[data[i][j],data[i][j]]]))}));
+ verified.push({cat:cats.indexOf(category),brand,model,gender,type,fs,rows,url,note,id:'source-'+verified.length,unit:'سانتی‌متر',lengths:[]});
+}
+const pt='منبع برای هر سایز عدد اسمی داده است. تطبیق قطعی فقط روی همان عددها انجام می‌شود.';
+published('هیوان','هیدا','شلوار','زنانه','flat',['ww','hw'],['L','XL','XXL'],[[[27,32],44],[[28,33],47],[[29,34],49]],hee+'hida-women-pants/','مقایسه بر اساس کمر و باسن لباس است. عرض‌ها نصف دور درج‌شده در جدول‌اند. تلورانس تولید اعلامی ±۲ سانتی‌متر است.');
+published('هیوان','یقه‌گرد ایران','تی‌شرت','مردانه','flat',['cw','topLength'],['L','XL','XXL','XXXL'],[[51,70],[52,72],[55,74],[57,76]],hee+'iran-round-neck-men-t-shirt/','مقایسه با عرض سینه (نصف دور لباس) و قد تی‌شرت مشابه. تلورانس تولید اعلامی ±۲ سانتی‌متر است.');
+for(const c of ['مانتو','شومیز','کت'])published('کانور','راهنمای بالاتنهٔ زنانه',c,'زنانه','body',['chest','waist','hip','arm'],['S / ۳۶','M / ۳۸','L / ۴۰','XL / ۴۲','XXL / ۴۴'],[[88,70,94,58],[92,74,98,59],[96,78,102,60],[100,82,106,61],[104,86,110,62]],con,pt);
+for(const c of ['تی‌شرت','پیراهن','کت'])published('کانور','راهنمای بالاتنهٔ مردانه',c,'مردانه','body',['chest','waist','shoulder','arm'],['S / ۴۶','M / ۴۸','L / ۵۰','XL / ۵۲','XXL / ۵۴'],[[96,84,44,62],[100,88,46,63],[104,92,48,64],[110,98,50,65],[116,104,52,66]],con,pt);
+published('پیر کاردین','راهنمای بالاتنه · ایران','پیراهن','مردانه','body',['chest','neck'],['XS / ۴۶','S / ۴۸','M / ۵۰','L / ۵۲','XL / ۵۴','۲XL / ۵۶','۳XL / ۵۸','۴XL / ۶۰','۵XL / ۶۲'],[[92,36],[96,38],[100,40],[104,42],[109,44],[115,46],[119,48],[122.5,50],[126,52]],pc,pt);
+for(const category of ['شلوار جین','شلوار چینو']){
+ published('پیر کاردین','دنیم و چینو · ایران',category,'مردانه','body',['waist'],['۲۸','۲۹','۳۰','۳۱','۳۲','۳۳','۳۴','۳۶','۳۸','۴۰','۴۲'],[79,81.5,84,86.5,89,91.5,94,99,104,109,114.5].map(x=>[x]),pc,pt);
+ verified.at(-1).lengths=[['۳۰',76.2],['۳۲',81.2],['۳۴',86.3]].map(([label,n])=>({label,r:{inseam:[n,n]}}));
+}
+published('آدیداس','بالاتنهٔ معمولی · UK','تی‌شرت','مردانه','body',['chest','waist','hip'],['XS','S','M','L','XL','2XL','3XL'],[[[83,86],[71,74],[82,85]],[[87,92],[75,80],[86,91]],[[93,100],[81,88],[92,99]],[[101,108],[89,96],[100,107]],[[109,118],[97,106],[108,116]],[[119,130],[107,119],[117,125]],[[131,142],[120,132],[126,135]]],adi+'size-m_tops.html','بازه‌های Regular؛ برای نسخهٔ Tall یا Short جدول همان نسخه را ببین.');
+published('آدیداس','بالاتنهٔ معمولی · UK','تی‌شرت','زنانه','body',['chest','waist','hip'],['2XS (0–2)','XS (4–6)','S (8–10)','M (12–14)','L (16–18)','XL (20–22)','2XL (24–26)'],[[[73,76],[57,60],[82,85]],[[77,82],[61,66],[86,91]],[[83,88],[67,72],[92,97]],[[89,94],[73,78],[98,103]],[[95,101],[79,85],[104,110]],[[102,109],[86,94],[111,117]],[[110,118],[95,104],[118,125]]],adi+'size-w_tops.html','عدد داخل پرانتز برچسب بریتانیاست.');
+published('نایکی','بالاتنهٔ Regular · US','تی‌شرت','مردانه','body',['chest','waist','hip','height'],['XS','S','M','L','XL','XXL','3XL','4XL'],[[31.5,35,25.5,29,31.5,35],[35,37.5,29,32,35,37.5],[37.5,41,32,35,37.5,41],[41,44,35,38,41,44],[44,48.5,38,43,44,47],[48.5,53.5,43,47.5,47,50.5],[53.5,58,47.5,52.5,50.5,53.5],[58,63,52.5,57,53.5,58.5]].map(a=>[[a[0],a[1]],[a[2],a[3]],[a[4],a[5]],[67,72]].map(pair=>pair.map(n=>+(n*2.54).toFixed(4)))),nike,'زیرمجموعهٔ XS تا 4XL معمولی؛ بازه‌های اینچی آمریکا با ضریب ۲٫۵۴ به سانتی‌متر تبدیل شده‌اند.');
+
+function keys(c,type){const body=[['chest'],['waist','hip'],['chest'],['chest','hip'],['chest'],['waist','hip'],['chest','waist','hip']][family(c)];return type==='body'?body:body.map(k=>({chest:'cw',hip:'hw',waist:'ww'}[k]))}
+const labels=['S','M','L','XL','XXL','3XL'];
+function ranges(fs,names){return names.map((label,i)=>({label,r:Object.fromEntries(fs.map(k=>{const lo=({chest:84,waist:68,hip:90,neck:34}[k])+i*(k==='neck'?2:6);return [k,[lo,lo+(k==='neck'?1.9:5.9)]]}))}))}
+function base(c,g){const fs=keys(c,'body');return {cat:c,gender:g,brand:'',model:'مرجع آموزشی آراد فیت ۱',type:'body',unit:'سانتی‌متر',fs,rows:ranges(fs,labels),lengths:[],ref:true}}
+const shirt={...base(0,'مردانه'),id:'shirt',brand:'آراد نمونه',model:'پیراهن کلاسیک',ref:false,test:true,fs:['chest','neck'],rows:ranges(['chest','neck'],labels)};
+const pants={...base(1,'یونیسکس'),id:'pants',brand:'آراد نمونه',model:'شلوار راسته',ref:false,test:true,rows:ranges(['waist','hip'],['۳۶','۳۸','۴۰','۴۲','۴۴','۴۶']),lengths:[{label:'کوتاه',r:{inseam:[68,74]}},{label:'معمولی',r:{inseam:[74.1,81]}},{label:'بلند',r:{inseam:[81.1,88]}}]};
+let tables=[shirt,pants];try{tables=JSON.parse((localStorage.getItem('aradfit.tables.v1')||localStorage.getItem('tansanj.tables.v1')))||tables}catch{}
+tables=[...tables,...verified.filter(v=>!tables.some(t=>t.id===v.id))];
+let cat=0,gender='مردانه',brand='',id='',values={},current,screen='home',draft;
+const opt=(v,t,sel)=>'<option value="'+esc(v)+'" '+(String(v)===String(sel)?'selected':'')+'>'+esc(t)+'</option>';
+function move(s){screen=s;window.scrollTo(0,0)}
+function chip(t){return '<span class="tag">'+esc(t)+'</span>'}
+function source(t){return (t.url?chip('جدول مستند')+' ':'')+(t.ref?chip('تخمینی'):t.test?chip('دادهٔ آزمایشی'):'')+' '+esc([t.brand,t.model].filter(Boolean).join(' · '))}
+function choose(c,g,b='',i=''){cat=c;gender=g;brand=b;id=i;values={};home()}
+let garmentQuery='',expanded=false,region='همه',brandQuery='';
+function norm(s){return String(s).toLowerCase().replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[\s‌ـ-]/g,'')}
+function tileList(){
+ const hits=cats.map((name,i)=>({name,i})).filter(x=>norm(x.name).includes(norm(garmentQuery)));
+ const visible=garmentQuery||expanded?hits:hits.filter(x=>x.i<7||x.i===cat);
+ $('#clothes').innerHTML=visible.map(({name,i})=>`<button data-c="${i}" aria-pressed="${cat===i}" class="tile ${cat===i?'active':''}">${svg(shapes[i])}${esc(name)}</button>`).join('')||'<p>لباسی پیدا نشد.</p>';
+ $('#more').hidden=!!garmentQuery;$('#more').textContent=expanded?'نمایش کمتر':'همهٔ '+fa(cats.length)+' نوع لباس';
+ $('#clothes').querySelectorAll('button').forEach(b=>b.onclick=()=>choose(+b.dataset.c,gender));
+}
+function home(){
+ move('home');const pool=tables.filter(t=>t.cat===cat&&t.gender===gender),models=pool.filter(t=>t.brand===brand);
+ current=models.find(t=>t.id===id)||base(cat,gender);if(current.ref&&brand)current.model+=' · جدول '+brand+' انتخاب نشده';
+ const names=[...new Set([...pool.map(t=>t.brand),...directory.map(b=>b.name)])];
+ app.innerHTML=`<div class="steps">انتخاب لباس　 /　 اندازه‌گیری　 /　 نتیجه</div><div class="hero"><div><small dir="ltr">ARAD FIT STUDIO · arad_developer_company</small><h1>برای چه لباسی سایز می‌خوای؟</h1></div>${tape}</div>
+ <label class="find">جست‌وجوی لباس<input id="clothSearch" type="search" value="${esc(garmentQuery)}" placeholder="هودی، کارگو، ترنچ‌کت…"></label><div class="tiles" id="clothes"></div><button class="link" id="more"></button>
+ <h2>مدل ${esc(cats[cat])}</h2><div class="options">${genders.map(g=>'<button data-g="'+g+'" aria-pressed="'+(gender===g)+'" class="'+(gender===g?'active':'')+'">'+g+'</button>').join('')}</div>
+ <div class="pair"><label>برند (اختیاری)<select id="brand">${opt('','بدون انتخاب برند',brand)+names.map(n=>opt(n,n,brand)).join('')}</select></label><label>جدول یا محصول<select id="model" ${models.length?'':'disabled'}>${opt('','مرجع آموزشی',id)+models.map(t=>opt(t.id,t.model,id)).join('')}</select></label></div>
+ <div class="muted">${brand&&!models.length?'برای این ترکیب جدول این برند ثبت نشده است. ':''}${source(current)}</div><button class="primary" id="next">شروع اندازه‌گیری</button><button class="wide" id="tailorHome">برگهٔ خیاطی حرفه‌ای (کت‌وشلوار سه‌تکه، پیراهن)</button><button class="wide" id="directory">مرور برندهای ایران و جهان</button>`;
+ tileList();$('#clothSearch').oninput=e=>{garmentQuery=e.target.value;tileList()};$('#more').onclick=()=>{expanded=!expanded;tileList()};
+ app.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>choose(cat,b.dataset.g));
+ $('#brand').onchange=e=>{const b=e.target.value,m=pool.filter(t=>t.brand===b);choose(cat,gender,b,m.length===1?m[0].id:'')};$('#model').onchange=e=>choose(cat,gender,brand,e.target.value);$('#next').onclick=measure;$('#directory').onclick=showBrands;$('#tailorHome').onclick=tailor;
+}
+function showBrands(){
+ move('directory');app.innerHTML=`<button id="leave" class="link">بازگشت به انتخاب لباس</button><h1>کتابخانهٔ برندها</h1><label>جست‌وجوی برند<input id="lookup" type="search" value="${esc(brandQuery)}"></label><div class="options">${['همه','ایران','جهان'].map(n=>'<button data-region="'+n+'" class="'+(n===region?'active':'')+'">'+n+'</button>').join('')}</div><p id="found"></p><div id="brandCards"></div>`;
+ function filter(){const hits=directory.filter(d=>(region==='همه'||d.region===region)&&norm(d.name+d.about).includes(norm(brandQuery)));$('#found').textContent=fa(hits.length)+' برند';$('#brandCards').innerHTML=hits.map(d=>{
+ const items=tables.filter(t=>t.brand===d.name);
+ return `<article class="panel"><div class="line"><strong>${esc(d.name)}</strong>${chip(d.region)}</div><small>${esc(d.about)}</small><p>${items.length?items.map(t=>'<button class="tablejump" data-table="'+esc(t.id)+'">'+esc(cats[t.cat]+' '+t.gender+' · '+t.model)+'</button>').join(''):'جدول عددی این برند هنوز در برنامه ثبت نشده است.'}</p><a target="_blank" rel="noopener" href="${esc(d.url)}">منبع معرفی</a></article>`;
+ }).join('')||'برندی با این عبارت پیدا نشد.';
+ $('#brandCards').querySelectorAll('button').forEach(b=>b.onclick=()=>{const t=tables.find(x=>x.id===b.dataset.table);garmentQuery='';choose(t.cat,t.gender,t.brand,t.id);measure()});}
+ $('#leave').onclick=home;$('#lookup').oninput=e=>{brandQuery=e.target.value;filter()};app.querySelectorAll('[data-region]').forEach(b=>b.onclick=()=>{region=b.dataset.region;showBrands()});filter();
+}
+function createCategory(){
+ move('new-category');app.innerHTML=`<button id="cancel" class="link">بازگشت</button><h1>افزودن نوع لباس</h1><form><label>نام لباس<input id="catName" required maxlength="48"></label><label>الگوی اندازه‌گیری<select id="family">${cats.slice(0,7).map((v,i)=>opt(i,v,2)).join('')}</select></label><p>الگو، اندازه‌های اولیهٔ لباس جدید را مشخص می‌کند. سپس از مدیریت جدول‌ها، بازه‌های محصول را وارد کن.</p><p class="error" role="alert"></p><button class="primary">ثبت نوع لباس</button></form>`;
+ $('#cancel').onclick=manager;$('form').onsubmit=e=>{e.preventDefault();const name=$('#catName').value.trim(),f=+$('#family').value;
+ if(!validName(name)||cats.some(n=>norm(n)===norm(name))){$('.error').textContent='نامی تازه با حروف یا اعداد وارد کن.';return}
+ const next=[...customCats,{name,f}];try{localStorage.setItem('arad.custom.categories',JSON.stringify(next))}catch{$('.error').textContent='ذخیره در این مرورگر ممکن نشد.';return}customCats=next;addCategory(name,f);draft={...base(cats.length-1,gender),ref:false,id:'t'+Date.now(),model:'',brand:'',rows:[blankRow(keys(cats.length-1,'body'))]};editor();};
+}
+const lengthKey=t=>t.type==='body'?'inseam':'seam';
+const number=s=>{let v=String(s).trim().replace(/[۰-۹]/g,c=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(c)).replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/[٫,]/,'.');return /^\d+(\.\d+)?$/.test(v)&&Number.isFinite(+v)&&+v>0?+v:NaN};
+const fa=n=>Number(n).toLocaleString('fa-IR',{maximumFractionDigits:8});
+function chart(rows,fs){return '<div class="scroll"><table><tr><th>برچسب</th>'+fs.map(k=>'<th>'+defs[k][0]+'</th>').join('')+'</tr>'+rows.map(r=>'<tr><td>'+esc(r.label)+'</td>'+fs.map(k=>'<td>'+r.r[k].map(fa).join(' تا ')+'</td>').join('')+'</tr>').join('')+'</table></div>'}
+function chartDetails(t){return (t.note?'<p class="muted">'+esc(t.note)+'</p>':'')+(t.url?'<a target="_blank" rel="noopener" href="'+esc(t.url)+'">منبع جدول سایز</a>':'')+'<details><summary>مشاهدهٔ جدول و بازه‌ها</summary><p>'+esc(t.unit)+' · '+(t.type==='body'?'اندازهٔ بدن':'اندازهٔ خود لباس')+'</p>'+chart(t.rows,t.fs)+(t.lengths.length?chart(t.lengths,[lengthKey(t)]):'')+'</details>'}
+function readings(key) {
+ const entries=[number(values[key])];
+ if(values[key+'2']) entries.push(number(values[key+'2']));
+ const factor=!values.entryUnit||values.entryUnit===current.unit?1:current.unit==='سانتی‌متر'?2.54:1/2.54;
+ return entries.map(n=>+(n*factor).toFixed(8));
+}
+function inside(value, range) {return value>=range[0] && value<=range[1]}
+function fits(row,key) {return readings(key).every(n=>inside(n,row.r[key]))}
+function matches(rows,fields) {return rows.filter(row=>fields.every(k=>fits(row,k)))}
+function readingLine(key) {return readings(key).map(fa).join(' و ')+' '+current.unit}
+function changesBand(rows,key) {
+ const v=readings(key);
+ return v.length===2 && rows.some(row=>inside(v[0],row.r[key])!==inside(v[1],row.r[key]));
+}
+function measure(){
+ move('measure');
+ const t=current,fields=[...t.fs,...(t.lengths.length?[lengthKey(t)]:[])];
+ const otherUnit=t.unit==='اینچ'?'سانتی‌متر':'اینچ';const inputUnit=values.entryUnit||t.unit;
+ const cards=fields.map(k=>`<section class="panel measure"><div class="field">${guide(k)}<div><h2>${defs[k][0]}</h2><p>${defs[k][1]}</p></div></div><div class="readings"><label>بار اول · ${inputUnit}<input required dir="ltr" inputmode="decimal" name="${k}" value="${esc(values[k])}"></label><label>بار دوم (اختیاری) · ${inputUnit}<input dir="ltr" inputmode="decimal" name="${k}2" value="${esc(values[k+'2'])}"></label></div></section>`).join('');
+ app.innerHTML=`<button class="link" id="back">انتخاب لباس</button><h1>اندازه‌گیری ${cats[cat]}</h1><p>${source(t)}</p><p>${t.type==='body'?'متر را روی بدن، صاف و بدون فشار قرار بده.':'یک لباس خوش‌اندازهٔ مشابه را روی سطح صاف پهن کن. پارچه را نکش.'} برای کنترل اندازه، متر را بردار و از همان نقطه دوباره اندازه بگیر.</p><form><label>واحد متر شما<select id="entryUnit">${opt(t.unit,t.unit,inputUnit)+opt(otherUnit,otherUnit,inputUnit)}</select></label>${cards}${chartDetails(t)}<p class="error" role="alert"></p><button class="primary">مشاهدهٔ نتیجه</button></form>`;
+ $('#entryUnit').onchange=e=>{
+  const factor=e.target.value==='سانتی‌متر'?2.54:1/2.54;
+  const inputs=[...$('form').querySelectorAll('input')];
+  if(inputs.some(el=>el.value.trim()&&!number(el.value))){e.target.value=inputUnit;$('.error').textContent='ابتدا مقدار نامعتبر را اصلاح کن.';return}
+  for(const el of inputs)values[el.name]=el.value?String(+(number(el.value)*factor).toFixed(10)):'';
+  values.entryUnit=e.target.value;measure();
+ };
+ $('#back').onclick=home;
+ $('form').onsubmit=e=>{
+  e.preventDefault();
+  for(const key of fields){for(const suffix of ['','2']){
+   const name=key+suffix,input=e.target.elements[name],v=input.value.trim();
+   if((v||!suffix)&&!number(v)){$('.error').textContent='برای '+defs[key][0]+' عدد مثبت وارد کن.';input.focus();return}
+   values[name]=v;
+  }}
+  tailor();
+ };
+}
+function verdict(rows,fields){
+ const candidates=matches(rows,fields);
+ if(candidates.length===1)return candidates[0].label;
+ if(candidates.length)return 'چند سایز هم‌پوشان';
+ if(fields.some(k=>changesBand(rows,k)))return 'نیاز به اندازه‌گیری دوباره';
+ if(fields.some(k=>!matches(rows,[k]).length)){
+  const beyond=fields.some(k=>{const lo=Math.min(...rows.map(r=>r.r[k][0])),hi=Math.max(...rows.map(r=>r.r[k][1]));return readings(k).some(n=>n<lo||n>hi)});
+  return beyond?'بیرون از جدول':'بین مقادیر ثبت‌شده';
+ }
+ return 'بین سایزها';
+}
+function explain(rows,k) {
+ const sizes=matches(rows,[k]).map(row=>esc(row.label));
+ if(sizes.length)return defs[k][0]+' '+readingLine(k)+' در بازهٔ '+sizes.join(' و ')+' است.';
+ if(changesBand(rows,k)){
+  const lines=readings(k).map(n=>{const hits=rows.filter(row=>inside(n,row.r[k])).map(r=>esc(r.label));return fa(n)+' '+current.unit+' ('+(hits.join(' / ')||'بیرون از جدول')+')'});
+  return defs[k][0]+' را دوباره بررسی کن. دو خوانش به بازه‌های متفاوت رسیدند: '+lines.join('، ')+'.';
+ }
+ return defs[k][0]+' '+readingLine(k)+' بیرون از بازه‌های ثبت‌شده است.';
+}
+function comparison(row){
+ return current.fs.map(k=>{
+  const [lo,hi]=row.r[k],v=readings(k);
+  const position=v.map(n=>Math.max(0,Math.min(100,hi===lo?50:100*(n-lo)/(hi-lo))));
+  const distances=v.map(n=>n<lo?fa(lo-n)+' '+current.unit+' پایین‌تر از حداقل':n>hi?fa(n-hi)+' '+current.unit+' بالاتر از حداکثر':n===lo||n===hi?'روی مرز سایز':'داخل بازه، '+fa(Math.min(n-lo,hi-n))+' '+current.unit+' تا نزدیک‌ترین مرز');
+  return `<div class="compare"><b>${defs[k][0]}</b><span>بازهٔ جدول: ${fa(lo)} تا ${fa(hi)} ${current.unit}</span><div class="rail" aria-hidden="true">${position.map((x,i)=>'<i class="dot d'+i+'" style="left:'+x+'%"></i>').join('')}</div>${v.map((n,i)=>'<small>'+fa(n)+' '+current.unit+' · '+distances[i]+'</small>').join('')}</div>`;
+ }).join('');
+}
+function result(){
+ move('result');
+ const t=current,lk=lengthKey(t),size=verdict(t.rows,t.fs),fit=matches(t.rows,t.fs);
+ const summary=t.fs.map(k=>explain(t.rows,k)).join(' ');
+ const len=t.lengths.length?verdict(t.lengths,[lk]):'';
+ const lenNote=len?explain(t.lengths,lk):'';
+ app.innerHTML=`<p class="stage">نتیجهٔ اندازه‌گیری · ${cats[cat]} · ${gender}</p><section class="outcome"><div>${source(t)}</div><h1 class="result">${esc(size)}</h1><p>${summary}</p>${t.ref?'<small>تخمین با مرجع آموزشی داخلی؛ برای خرید، جدول محصول را بررسی کن.</small>':''}</section>${len?'<section class="panel"><h2>طول شلوار · '+esc(len)+'</h2>'+lenNote+'</section>':''}<section class="panel"><h2>مقایسه با جدول محصول</h2><label>سایز برای مقایسه<select id="compareSize">${t.rows.map((r,i)=>opt(i,r.label,fit.length?t.rows.indexOf(fit[0]):0)).join('')}</select></label><div id="comparison"></div></section>${chartDetails(t)}<button class="primary" id="tailor">ساخت برگهٔ خیاطی حرفه‌ای</button><button class="wide" id="edit">ویرایش اندازه‌ها</button><div class="row"><button class="link" id="saveReport">دریافت گزارش متنی</button><button class="link" id="back">انتخاب لباس دیگر</button></div>`;
+ const refresh=()=>$('#comparison').innerHTML=comparison(t.rows[+$('#compareSize').value]);
+ $('#compareSize').onchange=refresh;refresh();
+ $('#edit').onclick=measure;$('#tailor').onclick=tailor;$('#back').onclick=home;
+ $('#saveReport').onclick=()=>{
+ const tmp=document.createElement('template');tmp.innerHTML=summary+' '+lenNote;
+ const lines=['آراد فیت (arad_developer_company) · '+new Date().toLocaleDateString('fa-IR'),cats[cat]+' · '+gender,[t.brand,t.model].filter(Boolean).join(' · '),t.test?'دادهٔ آزمایشی':t.ref?'تخمینی':'',t.type==='body'?'اندازهٔ بدن':'اندازهٔ خود لباس','نتیجهٔ سایز: '+size,len?'طول شلوار: '+len:'',tmp.content.textContent];
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+lines.filter(Boolean).join('\n')],{type:'text/plain;charset=utf-8'}));a.download='arad-fit-report.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+ };
+}
+function blankRow(fs){return {label:'',r:Object.fromEntries(fs.map(k=>[k,['','']]))}}
+function manager(){move('manager');app.innerHTML='<button id="leave" class="link">بازگشت به انتخاب لباس</button><h1>مدیریت جدول‌ها</h1><p>جدول‌ها در همین مرورگر ذخیره می‌شوند. هر جدول به یک برند، محصول و مدل لباس تعلق دارد.</p>'+tables.map((t,i)=>'<div class="panel line"><div><strong>'+esc(t.brand)+' · '+esc(t.model)+'</strong><br><small>'+cats[t.cat]+' · '+t.gender+'</small> '+(t.test?chip('دادهٔ آزمایشی'):'')+'</div><button data-index="'+i+'">ویرایش</button></div>').join('')+'<button class="primary" id="new">افزودن جدول</button><button class="wide" id="newCategory">افزودن نوع لباس</button>';$('#newCategory').onclick=createCategory;$('#leave').onclick=home;app.querySelectorAll('[data-index]').forEach(b=>b.onclick=()=>{draft=structuredClone(tables[+b.dataset.index]);editor()});$('#new').onclick=()=>{draft={...base(0,'مردانه'),ref:false,model:'',brand:'',id:'t'+Date.now(),rows:[blankRow(['chest'])]};editor()}}
+function editRows(rows,fs,group){return rows.map((r,i)=>'<div class="editrow" data-group="'+group+'" data-row="'+i+'"><div class="line"><label>برچسب '+(group==='lengths'?'طول':'سایز')+'<input required data-label value="'+esc(r.label)+'"></label><button type="button" class="link" data-remove>حذف ردیف</button></div>'+fs.map(k=>'<div>'+defs[k][0]+' <small>('+draft.unit+')</small><div class="row">'+['از','تا'].map((l,j)=>'<label>'+l+'<input required dir="ltr" inputmode="decimal" data-key="'+k+'" data-j="'+j+'" value="'+esc(r.r[k]?.[j]??'')+'"></label>').join('')+'</div></div>').join('')+'</div>').join('')}
+function editor(){move('editor');const d=draft;const sel=(name,caption,arr,val)=>'<label>'+caption+'<select id="'+name+'">'+arr.map(([k,t])=>opt(k,t,val)).join('')+'</select></label>';
+app.innerHTML='<button class="link" id="cancel">بازگشت بدون ذخیره</button><h1>جدول محصول</h1><form id="tableForm"><div class="pair"><label>برند<input required maxlength="80" id="bname" value="'+esc(d.brand)+'"></label><label>نام محصول<input required maxlength="100" id="mname" value="'+esc(d.model)+'"></label>'+sel('category','نوع لباس',cats.map((v,i)=>[i,v]),d.cat)+sel('gender','مدل لباس',genders.map(v=>[v,v]),d.gender)+sel('basis','مبنای جدول',[['body','اندازهٔ بدن'],['flat','اندازهٔ خود لباس روی سطح صاف']],d.type)+sel('unit','واحد بازه‌های واردشده',['سانتی‌متر','اینچ'].map(v=>[v,v]),d.unit)+'</div><p>بازه‌ها را با واحد و روش انتخاب‌شده از جدول محصول وارد کن. هر دو سر بازه شامل می‌شوند.</p>'+(family(d.cat)===0&&d.type==='body'?'<label><span><input id="neck" type="checkbox" style="width:auto" '+(d.fs.includes('neck')?'checked':'')+'> جدول به دور گردن نیاز دارد</span></label>':'')+'<h2>بازه‌های سایز</h2>'+editRows(d.rows,d.fs,'rows')+'<button type="button" id="row">افزودن سایز</button>'+(family(d.cat)===1?'<h2>طول جداگانهٔ شلوار (اختیاری)</h2>'+editRows(d.lengths,[lengthKey(d)],'lengths')+'<button type="button" id="len">افزودن طول</button>':'')+'<p class="error" role="alert"></p><button class="primary">ذخیرهٔ جدول</button></form>';
+function capture(){d.brand=$('#bname').value.trim();d.model=$('#mname').value.trim();d.gender=$('#gender').value;app.querySelectorAll('[data-row]').forEach(div=>{const r=d[div.dataset.group][+div.dataset.row];r.label=div.querySelector('[data-label]').value.trim();div.querySelectorAll('[data-key]').forEach(input=>{(r.r[input.dataset.key]??=['',''])[+input.dataset.j]=input.value})})}
+$('#cancel').onclick=manager;
+for(const el of app.querySelectorAll('#category,#basis,#unit,#neck'))el.onchange=()=>{capture();const old=d.type;d.cat=+$('#category').value;d.type=$('#basis').value;d.unit=$('#unit').value;d.fs=[...keys(d.cat,d.type)];if(family(d.cat)===0&&d.type==='body'&&$('#neck')?.checked)d.fs.push('neck');if(family(d.cat)!==1||old!==d.type)d.lengths=[];editor()};
+$('#row').onclick=()=>{capture();d.rows.push(blankRow(d.fs));editor()};if($('#len'))$('#len').onclick=()=>{capture();d.lengths.push(blankRow([lengthKey(d)]));editor()};app.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{capture();const e=b.closest('[data-row]');d[e.dataset.group].splice(+e.dataset.row,1);editor()});
+$('#tableForm').onsubmit=e=>{e.preventDefault();capture();const fail=m=>{sfx.err();return $('.error').textContent=m};
+if(!d.brand||!d.model||!d.rows.length)return fail('برند، نام محصول و حداقل یک سایز لازم است.');
+if(tables.some(t=>t.id!==d.id&&t.cat===d.cat&&t.gender===d.gender&&t.brand===d.brand&&t.model===d.model))return fail('این محصول قبلاً ثبت شده است.');
+for(const [rows,fs] of [[d.rows,d.fs],[d.lengths,[lengthKey(d)]]]){
+const seen=new Set();for(const r of rows){if(!r.label||seen.has(r.label))return fail('برچسب هر ردیف باید مشخص و یکتا باشد.');seen.add(r.label);
+for(const k of fs){const [lo,hi]=r.r[k].map(number);if(!lo||!hi||lo>hi)return fail('بازهٔ '+defs[k][0]+' برای '+r.label+' معتبر نیست.');r.r[k]=[lo,hi]}
+r.r=Object.fromEntries(fs.map(k=>[k,r.r[k]]));}}
+if(d.url){delete d.url;d.note="جدول توسط مدیر ویرایش شده است."}const next=tables.filter(t=>t.id!==d.id).concat(d);
+try{localStorage.setItem('aradfit.tables.v1',JSON.stringify(next));tables=next;brand='';id='';values={};manager()}catch{fail('مرورگر اجازهٔ ذخیره نداد. فایل را در مرورگری با حافظهٔ محلی فعال باز کن.')}}}
+
+const T={name:'',fit:'reg',pieces:{coat:1,vest:1,pants:1,shirt:0},v:{}};
+const gN={upper:'بالاتنه و دست',torso:'تنه',lower:'پایین‌تنه',foot:'پا (برای کفش)'};
+const tf=[['height','قد بدن','بدون کفش، پشت‌به‌دیوار، پاشنه‌ها کنار هم؛ از کف تا بالای سر.','upper'],['neck','دور گردن','متر دور پایهٔ گردن، زیر سیب آدم؛ یک انگشت جا بماند.','upper'],['shoulder','عرض شانه (سر تا سر)','از سرشانهٔ چپ تا راست، از پشت و روی برجستگی گردن.','upper'],['sleeve','قد آستین (شانه تا مچ)','از سرشانه تا استخوان مچ، دست کمی خم.','upper'],['bicep','دور بازو (کلفت‌ترین نقطه)','دور کلفت‌ترین نقطهٔ بازو، دست شل و آویزان.','upper'],['elbow','دور آرنج','دور آرنج با دست کمی خم.','upper'],['forearm','دور ساعد','دور کلفت‌ترین نقطهٔ ساعد.','upper'],['wrist','دور مچ','روی استخوان مچ، جای ساعت.','upper'],['armhole','دور حلقهٔ بازو','از سرشانه، زیر بغل، و برگشت به سرشانه (متر آزاد).','upper'],
+['chest','دور سینه','زیر بغل و روی برجسته‌ترین نقطهٔ سینه؛ متر موازی زمین، دو انگشت فاصله.','torso'],['chestw','عرض جلوی سینه','بین دو چین بغل در جلو، ۱۰ cm پایین‌تر از گودی گردن.','torso'],['backw','عرض پشت','بین دو چین بغل در پشت، ۱۰ cm پایین‌تر از برجستگی گردن.','torso'],['waist','دور کمر طبیعی','باریک‌ترین نقطهٔ تنه، بالای ناف؛ شکم را نده تو.','torso'],['belly','دور شکم (برجسته‌ترین نقطه)','روی برجسته‌ترین نقطهٔ شکم؛ متر کاملاً افقی. اگر شکم ندارد، برابر کمر.','torso'],['hip','دور باسن','پهن‌ترین نقطهٔ باسن؛ پاها کنار هم.','torso'],['back','قد پشت (گردن تا کمر)','از برجستگی مهرهٔ گردن تا خط کمر طبیعی.','torso'],['coatlen','طول کت دلخواه','از نقطهٔ کنار گردن تا جایی که کت تمام شود (حدود نصف شست؛ ۱ تا ۱٫۵ cm بالاتر از انتهای انگشت‌شست).','torso'],
+['rise','فاق (کمر تا صندلی، نشسته)','نشسته روی صندلی سخت، از کمر تا سطح صندلی کنار بدن.','lower'],['thigh','دور ران','کلفت‌ترین نقطهٔ ران، نزدیک کشاله.','lower'],['knee','دور زانو','روی کاسهٔ زانو، پا صاف.','lower'],['calf','دور ساق','کلفت‌ترین نقطهٔ ساق.','lower'],['ankle','دور مچ پا','باریک‌ترین نقطهٔ بالای قوزک.','lower'],['inseam','قد داخل پا','از فاق تا استخوان قوزک (نه تا کف زمین).','lower'],['outseam','قد کنار پا (کمر تا مچ پا)','از خط کمر طرف بدن تا قوزک.','lower'],
+['footL','طول پا','پاشنه به دیوار، روی کاغذ؛ بلندترین انگشت تا دیوار. عصر که پا ورم کرده اندازه بگیر؛ هر دو پا را بسنج و بزرگ‌تر را بنویس.','foot'],['footW','عرض پا','پهن‌ترین نقطهٔ کف پا (ایستاده).','foot'],['ball','دور پهن‌ترین بخش پا','دور برجستگی انگشتان (ball girth).','foot'],['instep','دور رویهٔ پا','دور برجسته‌ترین نقطهٔ روی پا، روی بند کفش.','foot']],tl=Object.fromEntries(tf);
+const fitN={slim:'جذب (Slim)',reg:'استاندارد (Regular)',rel:'راحت (Relaxed)'},pcN={coat:'کت',vest:'جلیقه',pants:'شلوار',shirt:'پیراهن'};
+const need={coat:['height','chest','waist','hip','shoulder','bicep','sleeve'],vest:['chest','waist','back'],pants:['waist','hip','thigh','rise','inseam','outseam'],shirt:['neck','chest','waist','shoulder','bicep','wrist','sleeve']};
+const f1=x=>Number(x).toLocaleString('fa-IR',{minimumFractionDigits:1,maximumFractionDigits:1}),fmm=x=>Math.round(x*10).toLocaleString('fa-IR',{useGrouping:false}),cell=x=>x==null?'—':f1(x),mmc=x=>x==null?'—':fmm(x);
+function tcalc(){
+ const v=T.v,i=['slim','reg','rel'].indexOf(T.fit),e=a=>a[i],r=x=>Math.round(x*10)/10,P=T.pieces,S=[],flags=[];
+ const mid=Math.max(v.waist||0,v.belly||0),dif=(v.belly||v.waist||0)-(v.waist||0),belly=dif>=3,sport=!!(v.bicep&&v.chest&&v.bicep/v.chest>=.35);
+ if(belly)flags.push('شکم برجسته: دور شکم '+f1(dif)+' سانتی‌متر ('+fmm(dif)+' میلی‌متر) از کمر بیشتر است؛ کمر کت، جلیقه، شلوار و پیراهن بر پایهٔ دور شکم محاسبه شد.');
+ if(sport)flags.push('بازوی درشت (نسبت بازو به سینه '+(v.bicep/v.chest).toFixed(2)+'): فضای اضافهٔ ۱٫۵ سانتی‌متر به بالای آستین کت و پیراهن اضافه شد.');
+ const row=(k,add,n='')=>({l:tl[k],b:v[k],f:r(v[k]+add),n}),ex=sport?1.5:0;
+ if(P.coat)S.push({t:'کت',r:[row('chest',e([8,12,16])),{l:'دور کمر کت',b:mid,f:r(mid+e([8,12,16])),n:belly?'بر پایهٔ دور شکم':''},row('hip',e([6,10,14])),row('shoulder',0,'بدون ease'),row('backw',1.5),row('chestw',1.5),row('armhole',4,'حلقهٔ آستین لباس'),{l:'دور بالای آستین',b:v.bicep,f:r(v.bicep+e([4,5,6])+ex),n:sport?'+۱٫۵ cm برای بازوی درشت':''},row('sleeve',-1.5,'با ۱٫۵ cm نمایش سرآستین پیراهن'),{l:'طول کت',b:v.coatlen,f:r(v.coatlen),n:'از کنار گردن؛ طبق اندازهٔ مستقیم'}]});
+ if(P.vest)S.push({t:'جلیقه',r:[row('chest',e([5,8,11])),{l:'دور کمر جلیقه',b:mid,f:r(mid+e([4,6,8])),n:belly?'بر پایهٔ دور شکم':''},{l:'طول جلیقه',b:v.back,f:r(v.back+14),n:'پیشنهادی؛ قد پشت + ۱۴ cm'}]});
+ if(P.pants)S.push({t:'شلوار',r:[{l:'دور کمر شلوار',b:mid,f:r(mid+e([1,2,3.5])),n:belly?'روی شکم؛ در اندازهٔ نهایی لحاظ شد':''},row('hip',e([6,10,14])),row('thigh',e([6,9,12])),row('knee',e([4,6,8])),row('calf',e([4,6,8]),'برای چکمه/ساق'),row('rise',belly?2:1,belly?'فاق +۲ cm (شکم برجسته)':'فاق +۱ cm'),{l:'دهانهٔ پاچه (دور کامل)',b:null,f:e([36,40,44]),n:'پیشنهادی'},row('inseam',0,'خیاط روی کفش برش را تنظیم کند'),row('outseam',0)]});
+ if(P.shirt)S.push({t:'پیراهن',r:[row('neck',e([1,1.5,2])),row('chest',e([8,12,16])),{l:'دور کمر پیراهن',b:mid,f:r(mid+e([8,12,16])),n:belly?'بر پایهٔ دور شکم':''},row('shoulder',0),{l:'دور بالای آستین',b:v.bicep,f:r(v.bicep+e([4,6,8])+ex),n:sport?'+۱٫۵ cm برای بازوی درشت':''},row('wrist',e([2.5,3.5,4.5]),'سرآستین'),row('sleeve',0,'تا مچ')]});
+ const km={'کت':'coat','جلیقه':'vest','شلوار':'pants','پیراهن':'shirt'};
+ S.forEach(sec=>{const a=T.adj[km[sec.t]]||0;if(a){flags.push(sec.t+': فضای راحتی '+(a>0?'+':'')+f1(a)+' سانتی‌متر ('+(a>0?'+':'')+fmm(a)+' میلی‌متر) توسط خیاط به دورها اضافه شد.');sec.r.forEach(x=>{if(/^دور/.test(x.l)&&!/آستین|حلقه|مچ/.test(x.l))x.f=r(x.f+a)})}});
+ if(v.footL){const eu=Math.round((v.footL+1.5)*1.5*2)/2,q=v.footW/v.footL;S.push({t:'کفش',r:[{l:'طول پا',b:v.footL,f:r(v.footL+1.2),n:'طول کف‌پایی کفش (۱۲ mm فاصلهٔ انگشت)؛ سایز اروپایی تقریبی '+f1(eu)},row('footW',.4,q<.37?'پای باریک':q<=.41?'پای معمولی':'پای پهن'),row('ball',1,'تقریبی'),row('instep',1,'تقریبی'),row('ankle',3,'دهانهٔ ساق/چکمه')]})}
+ return {S,flags};
+}
+function ttext(S,flags,date){
+ const L=['برگهٔ اندازه و دوخت · آراد فیت (arad_developer_company) · '+date,T.name?'مشتری: '+T.name:'','حالت دوخت: '+fitN[T.fit],...flags];
+ for(const s of S){L.push('','■ '+s.t);for(const x of s.r)L.push(x.l+': '+(x.b==null?'':'بدن '+f1(x.b)+' سانتی‌متر ('+fmm(x.b)+' میلی‌متر) ← ')+'لباس '+f1(x.f)+' سانتی‌متر ('+fmm(x.f)+' میلی‌متر)'+(x.n?' — '+x.n:''))}
+ return L.filter((x,i)=>x||i>2).join('\n');
+}
+const R={height:[100,230],neck:[25,55],shoulder:[30,65],sleeve:[45,85],bicep:[18,60],elbow:[18,45],forearm:[15,40],wrist:[11,24],armhole:[30,70],chest:[60,160],chestw:[25,60],backw:[25,60],waist:[45,150],belly:[45,170],hip:[60,170],back:[35,60],coatlen:[55,95],rise:[20,40],thigh:[35,90],knee:[25,55],calf:[25,60],ankle:[15,35],inseam:[55,100],outseam:[80,135],footL:[18,34],footW:[6,14],ball:[17,35],instep:[17,35]};
+const DEMO={height:178,neck:39,shoulder:46,sleeve:64,bicep:36,elbow:29,forearm:28,wrist:17,armhole:46,chest:100,chestw:38,backw:40,waist:88,belly:96,hip:102,back:45,coatlen:74,rise:28,thigh:60,knee:40,calf:38,ankle:23,inseam:80,outseam:106,footL:26.5,footW:10.2,ball:25,instep:25};
+T.adj={coat:0,vest:0,pants:0,shirt:0};T.raw={};T.warn=[];
+try{const d=JSON.parse((localStorage.getItem('aradfit.draft')||localStorage.getItem('tansanj.draft')));if(d&&d.v)Object.assign(T,{name:d.name||'',fit:d.fit||'reg',pieces:d.pieces||T.pieces,v:d.v,adj:{...T.adj,...d.adj}})}catch{}
+const tsave=()=>{try{localStorage.setItem('aradfit.draft',JSON.stringify({name:T.name,fit:T.fit,pieces:T.pieces,v:T.v,adj:T.adj}))}catch{}};
+let profiles=[];try{profiles=JSON.parse((localStorage.getItem('aradfit.profiles.v1')||localStorage.getItem('tansanj.profiles.v1')))||[]}catch{}
+const psaveAll=()=>{try{localStorage.setItem('aradfit.profiles.v1',JSON.stringify(profiles));return true}catch{return false}};
+const num2=x=>{let t=String(x).trim().replace(/[۰-۹]/g,c=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(c)).replace('٫','.').replace(',','.'),n=parseFloat(t);return isFinite(n)?Math.max(-5,Math.min(8,n)):0};
+function checks(){const v=T.v,E=[],W=[];
+ for(const [k,[a,b]] of Object.entries(R))if(v[k]&&(v[k]<a||v[k]>b))E.push(tl[k]+' باید بین '+fa(a)+' و '+fa(b)+' سانتی‌متر باشد.');
+ if(v.inseam&&v.outseam&&v.inseam>=v.outseam)E.push('قد داخل پا باید کمتر از قد کنار پا باشد.');
+ if(v.belly&&v.waist&&v.belly<v.waist-2)W.push('دور شکم از دور کمر کمتر است؛ دوباره بسنج.');
+ if(v.wrist&&v.forearm&&v.wrist>=v.forearm)W.push('دور مچ باید از دور ساعد کمتر باشد.');
+ if(v.knee&&v.thigh&&v.knee>v.thigh)W.push('دور زانو از دور ران بیشتر است.');
+ if(v.footW&&v.footL&&v.footW>v.footL*.5)W.push('عرض پا نسبت به طول پا غیرعادی است.');
+ if(v.bicep&&v.elbow&&v.bicep<v.forearm*.9)W.push('دور بازو نسبت به ساعد کم است؛ بازو را در کلفت‌ترین نقطه بسنج.');
+ return {E,W}}
+function tcap(){T.name=($('#tname')?.value||'').trim();document.querySelectorAll('form [name]').forEach(el=>{const t=el.value.trim(),n=number(t);T.raw[el.name]=el.value;if(t&&n)T.v[el.name]=n;else delete T.v[el.name]});tsave()}
+function tailor(){
+ move('tailor');
+ try{if(current&&current.type==='body'){const m=(values.entryUnit||current.unit)==='اینچ'?2.54:1;for(const [k,t] of [['chest','chest'],['waist','waist'],['hip','hip'],['neck','neck'],['shoulder','shoulder'],['arm','sleeve'],['height','height'],['inseam','inseam']]){const n=number(values[k]);if(!T.v[t]&&n)T.v[t]=+(n*m).toFixed(1)}}}catch{}
+ const N=tf.length;
+ app.innerHTML=`<button class="link" id="back">بازگشت</button><div class="hero"><div><small dir="ltr">ARAD TAILOR STUDIO · arad_developer_company</small><h1>برگهٔ خیاطی حرفه‌ای</h1><p class="muted">اندازه‌ها به سانتی‌متر با دقت ۱ میلی‌متر. پیشرفت شما خودکار ذخیره می‌شود.</p></div>${tape}</div>
+ <section class="panel"><div class="pair"><label>نام مشتری<input id="tname" value="${esc(T.name)}"></label><label>مشتریان ذخیره‌شده<select id="prof">${opt('','— انتخاب —','')+profiles.map(p=>opt(p.id,p.name+' · '+p.date,'')).join('')}</select></label></div><div class="acts"><button type="button" id="psave">ذخیرهٔ مشتری</button><button type="button" id="pdel">حذف مشتری</button><button type="button" id="demo">پر کردن نمونه</button><button type="button" id="clr">پاک کردن همه</button></div><h2>حالت دوخت</h2><div class="options">${Object.entries(fitN).map(([k,n])=>`<button type="button" data-fit="${k}" aria-pressed="${T.fit===k}" class="${T.fit===k?'active':''}">${n}</button>`).join('')}</div><h2>قطعه‌ها</h2><div class="options">${Object.entries(pcN).map(([k,n])=>`<button type="button" data-pc="${k}" aria-pressed="${!!T.pieces[k]}" class="${T.pieces[k]?'active':''}">${n}</button>`).join('')}</div></section>
+ <form><div class="figbox noprint"><svg id="figsvg" viewBox="0 0 300 640" aria-hidden="true"></svg><div id="figcap"></div></div><details class="panel"><summary>نکات اندازه‌گیری دقیق</summary><ul><li>لباس نازک و چسبان بپوش و جیب‌ها را خالی کن.</li><li>متر افقی و موازی زمین، چسبان ولی بدون فشار (جای دو انگشت).</li><li>اندازهٔ بدن با اندازهٔ لباس فرق دارد؛ برنامه خودش فضای راحتی را اضافه می‌کند.</li><li>بدن قرینه نیست؛ دست و پای بزرگ‌تر را بنویس و ترجیحاً کسی دیگر متر را بگیرد.</li><li>اگر لباس خوش‌اندازه داری، آن را هم روی میز بسنج و با نتیجه مقایسه کن.</li></ul></details>${Object.entries(gN).map(([g,gn])=>`<details class="panel" data-g="${g}" open><summary>${gn}<b></b></summary><div class="readings">${tf.filter(x=>x[3]===g).map(([k,n,h])=>`<label>${n}<input dir="ltr" inputmode="decimal" name="${k}" placeholder="${R[k][0]}–${R[k][1]} cm" value="${esc(T.raw[k]??T.v[k]??'')}"><small>${h}</small></label>`).join('')}</div></details>`).join('')}
+ <p class="error" role="alert"></p><div class="bar noprint"><div class="meter"><i id="meter"></i></div><span id="cnt"></span><button class="primary">ساخت برگه</button></div></form>`;
+ const upd=()=>{let n=0;const gc={};document.querySelectorAll('form [name]').forEach(el=>{const t=number(el.value),k=el.name,ok=!!t&&t>=R[k][0]&&t<=R[k][1],g=el.closest('details').dataset.g;gc[g]=gc[g]||[0,0];gc[g][1]++;if(ok){n++;gc[g][0]++}el.setAttribute('aria-invalid',String(!!el.value.trim()&&!ok))});$('#cnt').textContent=fa(n)+' از '+fa(N);$('#meter').style.width=100*n/N+'%';document.querySelectorAll('details[data-g]').forEach(d=>d.querySelector('b').textContent=fa(gc[d.dataset.g][0])+'/'+fa(gc[d.dataset.g][1]))};
+ const setHl=k=>{$('#figsvg').innerHTML=fig(k);const d=tf.find(x=>x[0]===k);$('#figcap').innerHTML=d?'<b>'+d[1]+'</b><p class="muted">'+d[2]+'</p>':'<b>یک اندازه را انتخاب کن</b><p class="muted">محل اندازه‌گیری روی بدن نشان داده می‌شود و با اندازه‌های شما تغییر می‌کند.</p>'};
+ setHl();upd();$('form').addEventListener('focusin',e=>{if(e.target.name)setHl(e.target.name)});$('form').oninput=()=>{upd();tcap();setHl(document.activeElement.name)};
+ $('#back').onclick=()=>current&&current.fs.every(k=>values[k])?result():home();
+ app.querySelectorAll('[data-fit]').forEach(b=>b.onclick=()=>{tcap();T.fit=b.dataset.fit;tsave();tailor()});
+ app.querySelectorAll('[data-pc]').forEach(b=>b.onclick=()=>{tcap();T.pieces[b.dataset.pc]^=1;tsave();tailor()});
+ const fail=m=>{sfx.err();return $('.error').textContent=m};
+ $('#prof').onchange=e=>{const p=profiles.find(x=>String(x.id)===e.target.value);if(!p)return;T.name=p.name;T.fit=p.fit;T.pieces={...p.pieces};T.v={...p.v};T.adj={...T.adj,...p.adj};T.raw={};tsave();tailor()};
+ $('#psave').onclick=()=>{tcap();if(!T.name)return fail('برای ذخیره، نام مشتری را بنویس.');const p={id:Date.now(),name:T.name,date:new Date().toLocaleDateString('fa-IR'),fit:T.fit,pieces:{...T.pieces},v:{...T.v},adj:{...T.adj}},i=profiles.findIndex(x=>x.name===T.name);if(i>=0)profiles[i]={...p,id:profiles[i].id};else profiles.push(p);psaveAll()?tailor():fail('مرورگر اجازهٔ ذخیره نداد.')};
+ $('#pdel').onclick=()=>{const id=$('#prof').value;if(!id)return fail('اول یک مشتری را از فهرست انتخاب کن.');if(!confirm('این مشتری حذف شود؟'))return;profiles=profiles.filter(x=>String(x.id)!==id);psaveAll();tailor()};
+ $('#demo').onclick=()=>{T.v={...DEMO};T.raw={};T.name=T.name||'نمونه';tsave();tailor()};
+ $('#clr').onclick=()=>{if(!confirm('همهٔ اندازه‌های واردشده پاک شود؟'))return;T.v={};T.raw={};T.warn=[];tsave();tailor()};
+ $('form').onsubmit=e=>{e.preventDefault();
+  const bad=[...e.target.elements].find(x=>x.name&&x.value.trim()&&!number(x.value));if(bad){bad.focus();return fail('برای «'+tl[bad.name]+'» عدد معتبر به سانتی‌متر وارد کن.')}
+  tcap();if(!Object.values(T.pieces).some(Boolean))return fail('حداقل یک قطعه انتخاب کن.');
+  const miss=tf.filter(x=>!T.v[x[0]]);if(miss.length){document.querySelector('[name="'+miss[0][0]+'"]').focus();return fail('این اندازه‌ها هنوز وارد نشده‌اند: '+miss.map(x=>x[1]).join('، '))}
+  const {E,W}=checks();if(E.length)return fail(E[0]);T.warn=W;tsheet()};
+}
+const HL={neck:['h',.15,'g'],shoulder:['h',.18,'g'],chest:['h',.26,'g'],chestw:['h',.26,'g'],backw:['h',.27,'g'],waist:['h',.37,'g'],belly:['h',.43,'g'],hip:['h',.5,'g'],armhole:['h',.2,'a'],bicep:['h',.29,'a'],elbow:['h',.4,'a'],forearm:['h',.45,'a'],wrist:['h',.52,'a'],sleeve:['s'],thigh:['h',.56,'l'],knee:['h',.72,'l'],calf:['h',.82,'l'],ankle:['h',.94,'l'],height:['v',-.01,'fl'],back:['v',.18,.37],coatlen:['v',.15,.45],rise:['v','wa','cr'],inseam:['v','cr','fl'],outseam:['v','wa','fl'],footL:['f'],footW:['f'],ball:['f'],instep:['f']};
+function fig(hl){
+ const v={...DEMO};for(const k in T.v)if(R[k]&&T.v[k]>=R[k][0]&&T.v[k]<=R[k][1])v[k]=T.v[k];if(v.inseam>=v.outseam)v.inseam=v.outseam-26;
+ const H=v.height,s=560/H,cx=150,Y=c=>40+c*s,w=c=>c*.15*s,sh=Y(H*.18),ch=Y(H*.26),wa=Y(H*.37),hp=Y(H*.5),cr=Y(H-v.inseam),nk=Y(H*.15),fl=Y(H),sx=v.shoulder/2*s,hr=H/15*s,P={wa,cr,fl};
+ const sym=p=>[...p.map(([y,h])=>[cx-h,y]),...p.map(([y,h])=>[cx+h,y]).reverse()].map(q=>q.join(',')).join(' '),pl=p=>`<polygon points="${p}" fill="#9a958b" stroke="var(--blue)" stroke-width="1"/>`;
+ let o=`<circle cx="${cx}" cy="${40+hr}" r="${hr}" fill="#9a958b"/>`+[-1,1].map(d=>pl(limb(cx+d*sx,sh+4,cx+d*(sx+v.sleeve*s*.16),sh+4+v.sleeve*s*.98,v.bicep*.32*s,v.wrist*.32*s))).join('')+[-1,1].map(d=>pl(limb(cx+d*w(v.hip)*.5,cr-8,cx+d*w(v.hip)*.55,fl,v.thigh*.32*s,v.ankle*.32*s))).join('')+pl(sym([[nk,w(v.neck)],[sh,sx],[ch,w(v.chest)],[wa,w(v.waist)],[(wa+hp)/2,w(v.belly)],[hp,w(v.hip)],[cr,w(v.hip)*.9]]));
+ const sp=HL[hl],ln=(a,b,c,d)=>`<line class="hl" x1="${a}" y1="${b}" x2="${c}" y2="${d}"/>`,yy=z=>typeof z==='string'?P[z]:Y(z*H);
+ if(sp){if(sp[0]==='h'){const y=Y(sp[1]*H),xc=sp[2]==='a'?cx+sx+(y-sh)*.163:cx+w(v.hip)*.52,hw=sp[2]==='g'?Math.max(w(v.chest),sx)+8:sp[2]==='a'?22:26,x0=sp[2]==='g'?cx:xc;o+=ln(x0-hw,y,x0+hw,y)}
+ else if(sp[0]==='v'){const x=cx-Math.max(w(v.hip),sx)-14,a=yy(sp[1]),b=yy(sp[2]);o+=ln(x,a,x,b)+ln(x-7,a,x+7,a)+ln(x-7,b,x+7,b)}
+ else if(sp[0]==='s')o+=ln(cx+sx+10,sh+4,cx+sx+10+v.sleeve*s*.16,sh+4+v.sleeve*s*.98);
+ else o+=`<ellipse class="hl" cx="${cx+w(v.hip)*.55}" cy="${fl-3}" rx="26" ry="8"/>`}
+ return o}
+function limb(x1,y1,x2,y2,w1,w2){const d=Math.hypot(x2-x1,y2-y1),nx=-(y2-y1)/d,ny=(x2-x1)/d;return [[x1+nx*w1/2,y1+ny*w1/2],[x2+nx*w2/2,y2+ny*w2/2],[x2-nx*w2/2,y2-ny*w2/2],[x1-nx*w1/2,y1-ny*w1/2]].map(p=>p.map(n=>n.toFixed(1)).join(',')).join(' ')}
+function mannequin(S){
+ const v=T.v,H=v.height,s=560/H,cx=150,Y=c=>40+c*s,w=c=>c*.15*s,g=(t,l)=>S.find(x=>x.t===t)?.r.find(x=>x.l===l)?.f,P=T.pieces;
+ const sh=Y(H*.18),ch=Y(H*.26),wa=Y(H*.37),hp=Y(H*.5),cr=Y(H-v.inseam),nk=Y(H*.15),fl=Y(H),sx=v.shoulder/2*s,hr=H/15*s;
+ const sym=p=>[...p.map(([y,h])=>[cx-h,y]),...p.map(([y,h])=>[cx+h,y]).reverse()].map(q=>q.join(',')).join(' ');
+ const poly=(pts,f,o=1)=>`<polygon points="${pts}" fill="${f}" fill-opacity="${o}" stroke="var(--blue)" stroke-width="1" stroke-linejoin="round"/>`;
+ const arm=(bw,ww,f,o)=>[-1,1].map(d=>poly(limb(cx+d*sx,sh+4,cx+d*(sx+v.sleeve*s*.16),sh+4+v.sleeve*s*.98,bw*.32*s,ww*.32*s),f,o)).join('');
+ const legs=(th,hm,f,o,len)=>[-1,1].map(d=>poly(limb(cx+d*w(v.hip)*.5,cr-8,cx+d*w(v.hip)*.55,Math.min(fl,len),th*.32*s,hm*.32*s),f,o)).join('');
+ let o=`<circle cx="${cx}" cy="${40+hr}" r="${hr}" fill="#9a958b"/>`+arm(v.bicep,v.wrist,'#9a958b')+legs(v.thigh,v.ankle,'#9a958b',1,fl)+poly(sym([[nk,w(v.neck)],[sh,sx],[ch,w(v.chest)],[wa,w(v.waist)],[(wa+hp)/2,w(v.belly)],[hp,w(v.hip)],[cr,w(v.hip)*.9]]),'#9a958b');
+ if(P.shirt)o+=arm(g('پیراهن','دور بالای آستین'),g('پیراهن','سرآستین')||v.wrist+3.5,'#e6edf0',.92)+poly(sym([[nk,w(v.neck)+4],[sh,sx],[ch,w(g('پیراهن','دور سینه'))],[wa,w(g('پیراهن','دور کمر پیراهن'))],[hp+14*s,w(g('پیراهن','دور کمر پیراهن'))]]),'#e6edf0',.92);
+ if(P.pants){const pw=g('شلوار','دور کمر شلوار'),ph=g('شلوار','دور باسن'),hm=g('شلوار','دهانهٔ پاچه (دور کامل)');o+=legs(g('شلوار','دور ران'),hm,'#33435e',.95,wa+v.outseam*s)+poly(sym([[wa,w(pw)],[hp,w(ph)],[cr,w(ph)*.95]]),'#33435e',.95)}
+ if(P.vest)o+=poly(sym([[sh+6,sx*.62],[ch,w(g('جلیقه','دور سینه'))],[wa,w(g('جلیقه','دور کمر جلیقه'))],[nk+g('جلیقه','طول جلیقه')*s,w(g('جلیقه','دور کمر جلیقه'))]]),'#7d8ea8',.93);
+ if(P.coat){const ce=g('کت','طول کت'),cw=g('کت','دور باسن');o+=arm(g('کت','دور بالای آستین'),v.wrist+4,'#4a5d7e',.9)+poly(sym([[nk,w(v.neck)+6],[sh,sx+4],[ch,w(g('کت','دور سینه'))],[wa,w(g('کت','دور کمر کت'))],[hp,w(cw)],[nk+ce*s,w(cw)]]),'#4a5d7e',.9)}
+ const lab=(y,t)=>`<line x1="${cx+sx+6}" x2="272" y1="${y}" y2="${y}" stroke="var(--muted)" stroke-dasharray="2 3"/><text x="274" y="${y-3}" font-size="9" fill="var(--text)" text-anchor="end">${t}</text>`;
+ const gc=(t,l,b)=>g(t,l)??b,main=P.coat?'کت':P.shirt?'پیراهن':P.vest?'جلیقه':'شلوار';
+ return `<section class="panel"><h2>پیش‌نمایش روی بدن شما</h2><svg viewBox="0 0 300 640" style="width:100%;max-width:320px;display:block;margin:auto" role="img" aria-label="پیش‌نمایش لباس روی مانکن">${o}${lab(ch,'سینه '+f1(gc(main,'دور سینه',v.chest))+' cm')}${lab(wa,'کمر '+f1(Math.max(v.waist,v.belly))+' cm')}${lab(hp,'باسن '+f1(v.hip)+' cm')}<text x="12" y="${fl-4}" font-size="9" fill="var(--muted)">قد ${f1(H)} cm</text></svg><small>مقیاس اندازه‌ها بر پایهٔ همین اندازه‌هاست. لباس‌ها با ضریب راحتی حالت «${fitN[T.fit]}» روی بدن قرار گرفته‌اند. این تصویر یک نمای شماتیک است و جای پرو را نمی‌گیرد.</small></section>`}
+function tsheet(){
+ const first=screen!=='tsheet';move('tsheet');if(first)sfx.ok();const {S,flags}=tcalc(),date=new Date().toLocaleDateString('fa-IR'),txt=ttext(S,flags,date),v=T.v,mid=Math.max(v.waist,v.belly||0),ig=x=>x==null?'—':(x/2.54).toLocaleString('fa-IR',{maximumFractionDigits:2});
+ let vd='';try{if(current&&current.type==='body'&&current.fs.every(k=>values[k]))vd=verdict(current.rows,current.fs)}catch{}
+ const vdHtml=vd?`<p class="panel">سایز طبق جدول انتخاب‌شده (${esc([current.brand,current.model].filter(Boolean).join(' · '))}): <b>${esc(vd)}</b></p>`:'',
+ cards=[['سایز کت',fa(Math.round(v.chest/2.54/2)*2)+(v.height<170?' S':v.height>182?' L':' R')],['دراپ',fa(Math.round((v.chest-mid)/2.54))],['کمر شلوار',fa(Math.round(mid/2.54))+'″'],['یقهٔ پیراهن',fa(Math.round((v.neck+1.5)/2.54*2)/2)+'″'],['کفش EU',f1(Math.round((v.footL+1.5)*1.5*2)/2)]],
+ btab=`<h2>همهٔ اندازه‌های بدن و روش اندازه‌گیری</h2><div class="scroll"><table><tr><th>اندازه</th><th>cm</th><th>mm</th><th>روش اندازه‌گیری</th></tr>${tf.map(([k,n,h])=>`<tr><td>${n}</td><td>${f1(v[k])}</td><td>${fmm(v[k])}</td><td style="white-space:normal;min-width:240px">${h}</td></tr>`).join('')}</table></div>`,
+ all=[...flags,...T.warn.map(x=>'هشدار: '+x)],
+ tsv=S.flatMap(x=>[x.t,...x.r.map(r=>[r.l,cell(r.b),mmc(r.b),cell(r.f),mmc(r.f),r.n].join('\t'))]).join('\n');
+ app.innerHTML=`<div class="noprint"><button class="link" id="back">ویرایش اندازه‌ها</button></div><article class="sheet"><div class="shead"><div><small dir="ltr">ARAD FIT SHEET · arad_developer_company</small><h1>برگهٔ اندازه و دوخت</h1></div><div>${T.name?'<b>'+esc(T.name)+'</b><br>':''}<small>${date} · ${fitN[T.fit]}</small></div></div><div class="cards">${cards.map(([a,b])=>'<div>'+a+'<b>'+b+'</b></div>').join('')}</div><small>سایزها تقریبی‌اند (کت بر پایهٔ سینه به اینچ، قد S/R/L، دراپ = سینه منهای کمر شلوار).</small>${all.length?'<ul class="flags">'+all.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':''}${vdHtml}${mannequin(S)}${S.map(s=>`<h2>${s.t}</h2><div class="scroll"><table><tr><th>اندازه</th><th>بدن cm</th><th>بدن mm</th><th>لباس cm</th><th>لباس mm</th><th>لباس in</th><th>توضیح</th></tr>${s.r.map(r=>`<tr><td>${esc(r.l)}</td><td>${cell(r.b)}</td><td>${mmc(r.b)}</td><td><b>${cell(r.f)}</b></td><td><b>${mmc(r.f)}</b></td><td>${ig(r.f)}</td><td>${esc(r.n)}</td></tr>`).join('')}</table></div>`).join('')}${btab}<p class="muted"><small>ضرایب راحتی پیش‌فرض‌اند و خیاط می‌تواند طبق پارچه و سلیقه اصلاح کند. همهٔ «دور»ها دور کامل‌اند.</small></p></article>
+ <div class="noprint"><details class="panel"><summary>تنظیم فضای راحتی توسط خیاط</summary><div class="pair">${Object.entries(pcN).filter(([k])=>T.pieces[k]).map(([k,n])=>`<label>${n} · افزودن به دورها (cm)<input data-adj="${k}" dir="ltr" inputmode="decimal" value="${T.adj[k]}"></label>`).join('')}</div><small>عدد منفی یعنی تنگ‌تر. بین ۵- تا ۸+ سانتی‌متر.</small></details>
+ <div class="acts"><button class="primary" id="copy" style="margin:0">کپی متن برگه</button><button id="tsvb">کپی برای اکسل</button>${navigator.share?'<button id="shr">اشتراک‌گذاری</button>':''}<button id="dl">دانلود فایل متنی</button><button id="prt">چاپ / ذخیره PDF</button></div><details><summary>متن قابل کپی</summary><textarea readonly id="plain" rows="14"></textarea></details></div>`;
+ $('#plain').value=txt;$('#back').onclick=tailor;$('#prt').onclick=()=>window.print();
+ const cp=async(t,b,l)=>{try{await navigator.clipboard.writeText(t)}catch{const a=$('#plain'),o=a.value;a.value=t;a.select();document.execCommand('copy');a.value=o}b.textContent='کپی شد ✓';setTimeout(()=>b.textContent=l,1800)};
+ $('#copy').onclick=e=>cp(txt,e.target,'کپی متن برگه');$('#tsvb').onclick=e=>cp(tsv,e.target,'کپی برای اکسل');
+ if($('#shr'))$('#shr').onclick=()=>navigator.share({title:'برگهٔ اندازه و دوخت',text:txt}).catch(()=>{});
+ app.querySelectorAll('[data-adj]').forEach(el=>el.onchange=()=>{T.adj[el.dataset.adj]=num2(el.value);tsave();tsheet()});
+ $('#dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+txt],{type:'text/plain;charset=utf-8'}));a.download='arad-fit-tailor-sheet.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+}
+const ICON=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f8fb0"/><stop offset="1" stop-color="#08283f"/></linearGradient><linearGradient id="it" x1="0" x2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset="1" stop-color="#f0c15a"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#ig)"/><circle cx="232" cy="236" r="118" fill="url(#it)"/><g stroke="#a87a1e" stroke-width="6" stroke-linecap="round"><line x1="318.0" y1="236.0" x2="338.0" y2="236.0"/><line x1="315.1" y1="258.3" x2="326.7" y2="261.4"/><line x1="306.5" y1="279.0" x2="323.8" y2="289.0"/><line x1="292.8" y1="296.8" x2="301.3" y2="305.3"/><line x1="275.0" y1="310.5" x2="285.0" y2="327.8"/><line x1="254.3" y1="319.1" x2="257.4" y2="330.7"/><line x1="232.0" y1="322.0" x2="232.0" y2="342.0"/><line x1="209.7" y1="319.1" x2="206.6" y2="330.7"/><line x1="189.0" y1="310.5" x2="179.0" y2="327.8"/><line x1="171.2" y1="296.8" x2="162.7" y2="305.3"/><line x1="157.5" y1="279.0" x2="140.2" y2="289.0"/><line x1="148.9" y1="258.3" x2="137.3" y2="261.4"/><line x1="146.0" y1="236.0" x2="126.0" y2="236.0"/><line x1="148.9" y1="213.7" x2="137.3" y2="210.6"/><line x1="157.5" y1="193.0" x2="140.2" y2="183.0"/><line x1="171.2" y1="175.2" x2="162.7" y2="166.7"/><line x1="189.0" y1="161.5" x2="179.0" y2="144.2"/><line x1="209.7" y1="152.9" x2="206.6" y2="141.3"/><line x1="232.0" y1="150.0" x2="232.0" y2="130.0"/><line x1="254.3" y1="152.9" x2="257.4" y2="141.3"/><line x1="275.0" y1="161.5" x2="285.0" y2="144.2"/><line x1="292.8" y1="175.2" x2="301.3" y2="166.7"/><line x1="306.5" y1="193.0" x2="323.8" y2="183.0"/><line x1="315.1" y1="213.7" x2="326.7" y2="210.6"/></g><circle cx="232" cy="236" r="64" fill="#0d3b55"/><circle cx="232" cy="236" r="24" fill="#f0c15a"/><rect x="300" y="318" width="168" height="48" rx="8" fill="url(#it)"/><g stroke="#a87a1e" stroke-width="5" stroke-linecap="round"><line x1="316" y1="322" x2="316" y2="342"/><line x1="332" y1="322" x2="332" y2="334"/><line x1="348" y1="322" x2="348" y2="342"/><line x1="364" y1="322" x2="364" y2="334"/><line x1="380" y1="322" x2="380" y2="342"/><line x1="396" y1="322" x2="396" y2="334"/><line x1="412" y1="322" x2="412" y2="342"/><line x1="428" y1="322" x2="428" y2="334"/><line x1="444" y1="322" x2="444" y2="342"/><line x1="460" y1="322" x2="460" y2="334"/></g><path d="M96 430L196 340" stroke="#fff" stroke-width="9" stroke-linecap="round"/><circle cx="104" cy="422" r="7" fill="none" stroke="#fff" stroke-width="4"/><path d="M104 422C70 400 120 380 80 350" stroke="#ff8a5c" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="1 11"/></svg>`;
+let snd=true;try{snd=(localStorage.getItem('aradfit.sound')||localStorage.getItem('arad.tansanj.sound'))!=='off'}catch{}
+let AC;const tone=(f,d,t='sine',v=.06,at=0)=>{if(!snd)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain(),n=AC.currentTime+at;o.type=t;o.frequency.setValueAtTime(f,n);g.gain.setValueAtTime(v,n);g.gain.exponentialRampToValueAtTime(.0001,n+d);o.connect(g);g.connect(AC.destination);o.start(n);o.stop(n+d)}catch{}};
+const sfx={tap:()=>tone(520,.07,'triangle'),pop:()=>{tone(660,.06,'triangle',.07);tone(990,.09,'sine',.05,.05)},ok:()=>[523,659,784,1046].forEach((f,i)=>tone(f,.22,'sine',.06,i*.09)),err:()=>{tone(220,.18,'sawtooth',.04);tone(165,.22,'sawtooth',.04,.13)}};
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('button,select');if(!b||b.disabled)return;b.classList.contains('primary')?sfx.pop():sfx.tap();if(b.tagName!=='BUTTON')return;const r=b.getBoundingClientRect(),z=Math.max(r.width,r.height)*2.2,p=document.createElement('span');p.className='rip';p.style.cssText=`width:${z}px;height:${z}px;left:${e.clientX-r.left-z/2}px;top:${e.clientY-r.top-z/2}px`;b.appendChild(p);setTimeout(()=>p.remove(),650)});
+const IC={sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',moon:'<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',on:'<path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor" fill-opacity=".2"/><path class="w1" d="M16 9.5a4 4 0 0 1 0 5"/><path class="w2" d="M18.5 7a8 8 0 0 1 0 10"/>',off:'<path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor" fill-opacity=".2"/><path d="M17 9.5l5 5M22 9.5l-5 5"/>',grid:'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18M9 10v10"/>'};
+const tbtn=(n,l)=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg><span class="lb">${l}</span>`;
+const snb=()=>{$('#snd').innerHTML=tbtn(snd?'on':'off',snd?'صدا':'بی‌صدا');$('#snd').setAttribute('aria-label',snd?'خاموش کردن صدا':'روشن کردن صدا')};snb();$('#manage').innerHTML=tbtn('grid','جدول‌ها');$('#manage').setAttribute('aria-label','مدیریت جدول‌ها');$('#snd').onclick=()=>{snd=!snd;try{localStorage.setItem('aradfit.sound',snd?'on':'off')}catch{}snb();if(snd)sfx.pop()};
+$('#logo').innerHTML=ICON;
+function theme(light){document.documentElement.classList.toggle('light',light);$('#theme').innerHTML=tbtn(light?'moon':'sun',light?'پوستهٔ تیره':'پوستهٔ روشن');$('#theme').setAttribute('aria-label',light?'تغییر به پوستهٔ تیره':'تغییر به پوستهٔ روشن');document.querySelector('meta[name=theme-color]').content=light?'#f4f3ec':'#0b1120'}
+try{theme((localStorage.getItem('aradfit.theme')||localStorage.getItem('arad.tansanj.theme'))==='light')}catch{theme(false)}
+$('#theme').onclick=()=>{const light=!document.documentElement.classList.contains('light');theme(light);try{localStorage.setItem('aradfit.theme',light?'light':'dark')}catch{}};
+$('#manage').onclick=manager;home();
+
+// PWA Service Worker & Install Prompt (GitHub Pages compatible relative scope)
+if('serviceWorker' in navigator){
+ window.addEventListener('load',()=>{
+  navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{});
+ });
+}
+let deferredPrompt=null;
+const installBtn=$('#installBtn');
+if(installBtn){
+ installBtn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span class="lb">نصب برنامه</span>';
+ installBtn.setAttribute('aria-label','نصب برنامه آراد فیت');
+ window.addEventListener('beforeinstallprompt',e=>{
+  e.preventDefault();
+  deferredPrompt=e;
+  installBtn.hidden=false;
+ });
+ installBtn.onclick=async()=>{
+  if(!deferredPrompt)return;
+  deferredPrompt.prompt();
+  try{await deferredPrompt.userChoice}catch{}
+  deferredPrompt=null;
+  installBtn.hidden=true;
+ };
+ window.addEventListener('appinstalled',()=>{
+  deferredPrompt=null;
+  installBtn.hidden=true;
+  if(typeof sfx!=='undefined')sfx.ok();
+ });
+}
+</script>
+</body>
+</html>
